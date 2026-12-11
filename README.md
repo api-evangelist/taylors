@@ -90,7 +90,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Taylors Agentic Access](https://apis.io/agentic-access/taylors/taylors-agentic-access/)
+- [Taylor's University Agentic Access](https://apis.io/agentic-access/taylors/taylors-agentic-access/)
 
 #### JSON Schema (4)
 
@@ -105,8 +105,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Taylors Item Structure](https://apis.io/json-structure/taylors/taylors-item-structure/)
-- [Taylors Patron Structure](https://apis.io/json-structure/taylors/taylors-patron-structure/)
+- [Taylor's University Item Structure](https://apis.io/json-structure/taylors/taylors-item-structure/)
+- [Taylor's University Patron Structure](https://apis.io/json-structure/taylors/taylors-patron-structure/)
 
 #### JSON-LD (1)
 
@@ -124,9 +124,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Taylors Getcheckout Example](https://apis.io/examples/taylors/taylors-getCheckout-example/)
-- [Taylors Getitem Example](https://apis.io/examples/taylors/taylors-getItem-example/)
-- [Taylors Getpatron Example](https://apis.io/examples/taylors/taylors-getPatron-example/)
+- [Taylor's University Getcheckout Example](https://apis.io/examples/taylors/taylors-getCheckout-example/)
+- [Taylor's University Getitem Example](https://apis.io/examples/taylors/taylors-getItem-example/)
+- [Taylor's University Getpatron Example](https://apis.io/examples/taylors/taylors-getPatron-example/)
 
 #### Collections (6)
 
@@ -150,56 +150,57 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Taylors Authentication](https://apis.io/security/taylors/taylors-authentication/)
-- [Taylors Domain Security](https://apis.io/security/taylors/taylors-domain-security/)
+- [Taylor's University Authentication](https://apis.io/security/taylors/taylors-authentication/)
+- [Taylor's University Domain Security](https://apis.io/security/taylors/taylors-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Taylors Scopes](https://apis.io/scopes/taylors/taylors-scopes/)
+- [Taylor's University Scopes](https://apis.io/scopes/taylors/taylors-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Taylors Plans Pricing](https://apis.io/plans/taylors/taylors-plans-pricing/)
+- [Taylor's University Plans Pricing](https://apis.io/plans/taylors/taylors-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Taylors Rate Limits](https://apis.io/rate-limits/taylors/taylors-rate-limits/)
+- [Taylor's University Rate Limits](https://apis.io/rate-limits/taylors/taylors-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Taylors Finops](https://apis.io/finops/taylors/taylors-finops/)
+- [Taylor's University Finops](https://apis.io/finops/taylors/taylors-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://university.taylors.edu.my/en.html)
+- [Website](https://www.taylors.edu.my)
 - [API reference](https://librarycatalogue.taylors.edu.my/api/v1/)
 - [Support](https://university.taylors.edu.my/en/get-in-touch/contact-information.html)
+- [Terms of service](https://www.taylors.edu.my/terms-conditions/)
 - [Privacy policy](https://university.taylors.edu.my/en/privacy-policy.html)
 
 ## API Evangelist rating
 
-**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 60.6 |
+| Contract quality | 65.7 |
 | Contract governance | 23.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 26.3** — agent-aware
+**Agent readiness 31.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -224,8 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 30.4** — Education & Research
+**Regulatory alignment 24.5** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/taylors/](https://apis.io/providers/taylors/).
 
